@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">CarRent</div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#cars">Cars</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Rent Your Dream Car Today</h1>
+        <p>Affordable, Luxury and Sports Cars Available</p>
+        <button onclick="document.getElementById('cars').scrollIntoView();">
+            Explore Cars
+        </button>
+    </section>
+
+    <!-- Cars Section -->
+    <section id="cars" class="cars">
+
+        <h2>Featured Cars</h2>
+
+        <!-- Search and Filter -->
+        <div class="search-filter">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Car...">
+
+            <select id="filterSelect">
+                <option value="all">All Cars</option>
+                <option value="petrol">Petrol</option>
+                <option value="diesel">Diesel</option>
+                <option value="electric">Electric</option>
+            </select>
+
+        </div>
+
+        <div class="car-container">
+
+            <!-- BMW -->
+            <div class="car-card" data-fuel="petrol">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600" alt="BMW X5">
+                <h3>BMW X5</h3>
+                <p>₹5000/day</p>
+                <p class="fuel">Petrol</p>
+                <p>5 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+            <!-- Audi -->
+            <div class="car-card" data-fuel="diesel">
+                <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600" alt="Audi A4">
+                <h3>Audi A4</h3>
+                <p>₹4500/day</p>
+                <p class="fuel">Diesel</p>
+                <p>5 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+            <!-- Mahindra Thar -->
+            <div class="car-card" data-fuel="diesel">
+                <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?w=600" alt="Mahindra Thar">
+                <h3>Mahindra Thar</h3>
+                <p>₹3500/day</p>
+                <p class="fuel">Diesel</p>
+                <p>4 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+            <!-- Hyundai Creta -->
+            <div class="car-card" data-fuel="petrol">
+                <img src="images/Hyundai Creta.jpg" alt="Hyundai Creta">
+                <h3>Hyundai Creta</h3>
+                <p>₹3000/day</p>
+                <p class="fuel">Petrol</p>
+                <p>5 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+            <!-- Kia Seltos -->
+            <div class="car-card" data-fuel="diesel">
+                <img src="images/Kia seltos.jpg" alt="Kia Seltos">
+                <h3>Kia Seltos</h3>
+                <p>₹3200/day</p>
+                <p class="fuel">Diesel</p>
+                <p>5 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+            <!-- Toyota Innova -->
+            <div class="car-card" data-fuel="diesel">
+                <img src="images/Toyota Innova.jpg" alt="Toyota Innova">
+                <h3>Toyota Innova</h3>
+                <p>₹4000/day</p>
+                <p class="fuel">Diesel</p>
+                <p>7 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+            <!-- Honda City -->
+            <div class="car-card" data-fuel="petrol">
+                <img src="images/Honda City.jpg" alt="Honda City">
+                <h3>Honda City</h3>
+                <p>₹2800/day</p>
+                <p class="fuel">Petrol</p>
+                <p>5 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+            <!-- Tesla Model 3 -->
+            <div class="car-card" data-fuel="electric">
+                <img src="images/Tesla Model 3.jpg" alt="Tesla Model 3">
+                <h3>Tesla Model 3</h3>
+                <p>₹6000/day</p>
+                <p class="fuel">Electric</p>
+                <p>5 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+            <!-- Maruti Suzuki -->
+            <div class="car-card" data-fuel="petrol">
+                
+                
+                <h3>Maruti Suzuki Brezza</h3>
+                <p>₹2500/day</p>
+                <p class="fuel">Petrol</p>
+                <p>5 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+            <!-- Ford Endeavour -->
+            <div class="car-card" data-fuel="diesel">
+                <img src="images/Ford Endeavour.jpg" alt="Ford Endeavour">
+                <h3>Ford Endeavour</h3>
+                <p>₹5500/day</p>
+                <p class="fuel">Diesel</p>
+                <p>7 Seats</p>
+                <p>🟢 Available</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+
+        <h2>Book Your Car</h2>
+
+        <form id="bookingForm">
+
+            <input type="text" id="name" placeholder="Enter Your Name" required>
+
+            <input type="tel" id="phone" placeholder="Enter Phone Number" required>
+
+            <input type="date" id="pickup" required>
+
+            <input type="date" id="return" required>
+
+            <select id="carSelect">
+                <option>BMW X5</option>
+                <option>Audi A4</option>
+                <option>Mahindra Thar</option>
+                <option>Hyundai Creta</option>
+                <option>Kia Seltos</option>
+                <option>Toyota Innova</option>
+                <option>Honda City</option>
+                <option>Tesla Model 3</option>
+                <option>Maruti Suzuki Brezza</option>
+                <option>Ford Endeavour</option>
+            </select>
+
+            <button type="submit">
+                Book Now
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <h3>CarRent</h3>
+
+        <p>Email: carrent@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>© 2026 Car Rental Management System</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
